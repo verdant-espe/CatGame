@@ -89,9 +89,9 @@ public class ChangeAnim : MonoBehaviour
     }
 
     // Changes to hurt sprite when player touches harmful item
-    private void OnTriggerEnter(Collider col)
+    private void OnTriggerEnter(Collider other)
     {
-        if (col.gameObject.tag == "Harm")
+        if (other.gameObject.CompareTag("Harm"))
         {
             catAnimator.SetTrigger("DoHurt");
         }

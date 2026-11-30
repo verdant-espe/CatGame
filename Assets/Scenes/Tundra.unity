@@ -4332,7 +4332,7 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 464320057}
   m_Enabled: 1
-  m_CellSize: {x: 0.3, y: 0.3, z: 0.3}
+  m_CellSize: {x: 0.3, y: 0.32, z: 0.3}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
@@ -6285,7 +6285,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GenerateTrees
   tree: {fileID: 1750120650760627325, guid: 38c7ea31d22a69141866025d7f9f16c1, type: 3}
-  maxTreeNumb: 0
 --- !u!1001 &566743690
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6433,6 +6432,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GenerateOtherPlants
   plant1: {fileID: 2875208311766602060, guid: 3d719c0fb7364b84cbd385c67a0c9655, type: 3}
+  plant2: {fileID: 0}
+  plant3: {fileID: 0}
 --- !u!1 &572815413
 GameObject:
   m_ObjectHideFlags: 0
@@ -8684,7 +8685,7 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 718703227}
   m_Enabled: 1
-  m_CellSize: {x: 0.3, y: 0.3, z: 0.3}
+  m_CellSize: {x: 0.3, y: 0.32, z: 0.3}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
@@ -15468,7 +15469,7 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1343305452}
   m_Enabled: 1
-  m_CellSize: {x: 0.3, y: 0.3, z: 0.3}
+  m_CellSize: {x: 0.3, y: 0.32, z: 0.3}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0

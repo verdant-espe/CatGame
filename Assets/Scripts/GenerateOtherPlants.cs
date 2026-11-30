@@ -2,10 +2,14 @@ using UnityEngine;
 
 public class GenerateOtherPlants : MonoBehaviour
 {
-    // References plant model
+    // References plant model 1
     public GameObject plant1;
 
-    // public GameObject plant2;
+    // References plant model 2
+    public GameObject plant2;
+
+    // References plant model 3
+    public GameObject plant3;
 
     // Maximum time the plants spawn in
     private float maxTime = 15f;
@@ -51,11 +55,13 @@ public class GenerateOtherPlants : MonoBehaviour
         // If time is less than/equal to spawnTime, spawn a plant and set a random time
         if (time >= spawnTime)
         {
-            SpawnPlants();
+            SpawnPlant1();
+            SpawnPlant2();
+            SpawnPlant3();
             SetRandomTime();
         }
     }
-    void SpawnPlants()
+    void SpawnPlant1()
     {
         // Spawns plant at random position
         Vector3 spawnPos = new Vector3(Random.Range(spawnLimitXLeft, spawnLimitXRight), spawnLimitY, Random.Range(spawnLimitZBack, spawnLimitZFront));
@@ -65,6 +71,30 @@ public class GenerateOtherPlants : MonoBehaviour
 
         // Spawns in a plant
         Instantiate(plant1, spawnPos, plant1.transform.rotation);
+    }
+
+    void SpawnPlant2()
+    {
+        // Spawns plant at random position
+        Vector3 spawnPos = new Vector3(Random.Range(spawnLimitXLeft, spawnLimitXRight), spawnLimitY, Random.Range(spawnLimitZBack, spawnLimitZFront));
+
+        // Resets time
+        time = 0;
+
+        // Spawns in a plant
+        Instantiate(plant2, spawnPos, plant2.transform.rotation);
+    }
+
+    void SpawnPlant3()
+    {
+        // Spawns plant at random position
+        Vector3 spawnPos = new Vector3(Random.Range(spawnLimitXLeft, spawnLimitXRight), spawnLimitY, Random.Range(spawnLimitZBack, spawnLimitZFront));
+
+        // Resets time
+        time = 0;
+
+        // Spawns in a plant
+        Instantiate(plant3, spawnPos, plant3.transform.rotation);
     }
 
     void SetRandomTime()
