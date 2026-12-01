@@ -51,7 +51,7 @@ GameObject:
   - component: {fileID: 5576219809044938086}
   - component: {fileID: 8346475449158554987}
   m_Layer: 0
-  m_Name: Clay
+  m_Name: TexturedOrangeClay
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

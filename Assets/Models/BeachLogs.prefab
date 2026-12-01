@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 5284260504328728417}
   - component: {fileID: 169255953414856976}
   m_Layer: 0
-  m_Name: Logs
+  m_Name: BeachLogs
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

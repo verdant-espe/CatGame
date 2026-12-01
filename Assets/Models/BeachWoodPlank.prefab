@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 1989831614410579563}
   - component: {fileID: 1899761462012450288}
   m_Layer: 0
-  m_Name: WoodPlank
+  m_Name: BeachWoodPlank
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

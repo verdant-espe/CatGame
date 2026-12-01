@@ -429,7 +429,7 @@ GameObject:
   - component: {fileID: 8341201439180226448}
   - component: {fileID: 4221786908154259826}
   m_Layer: 0
-  m_Name: GrassBlock (3)
+  m_Name: SnowyGrass
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 4555429930855380133}
   - component: {fileID: 8413890056068926104}
   m_Layer: 0
-  m_Name: Wood
+  m_Name: TundraWood
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

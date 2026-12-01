@@ -14,9 +14,8 @@ GameObject:
   - component: {fileID: 2636112548270441406}
   - component: {fileID: 8096421362766618607}
   - component: {fileID: 2440579408652982396}
-  - component: {fileID: 614839863127754368}
   m_Layer: 0
-  m_Name: BerryItself
+  m_Name: Berry
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -168,20 +167,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.21057081, y: 0.25145984, z: 0.03215313}
   m_Center: {x: -0.00038695335, y: -0.00014054775, z: 0.0013256073}
---- !u!114 &614839863127754368
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1011014984930262755}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 436fe4df789d4104bb4c18c96ee07ba7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FruitHeal
-  playerHealth: {fileID: 0}
-  healthRegen: 1
 --- !u!1 &8903486591948628409
 GameObject:
   m_ObjectHideFlags: 0
@@ -192,6 +177,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2574976897051954362}
   - component: {fileID: 5970022036129952866}
+  - component: {fileID: 8918862064881528551}
   m_Layer: 0
   m_Name: Berry
   m_TagString: Untagged
@@ -230,9 +216,22 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.10705066, y: 0.12374544, z: 0.049809456}
   m_Center: {x: 0.00012528896, y: 0.0625, z: -0.0001449585}
+--- !u!114 &8918862064881528551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8903486591948628409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 436fe4df789d4104bb4c18c96ee07ba7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FruitHeal
+  healthRegen: 1

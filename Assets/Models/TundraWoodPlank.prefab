@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 63139642480216062}
   - component: {fileID: 4067927213110577066}
   m_Layer: 0
-  m_Name: WoodPlank
+  m_Name: TundraWoodPlank
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

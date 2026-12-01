@@ -14,9 +14,8 @@ GameObject:
   - component: {fileID: 108722076243708768}
   - component: {fileID: 825448626840380521}
   - component: {fileID: 9121594695578611848}
-  - component: {fileID: 5930577007822984849}
   m_Layer: 0
-  m_Name: CoconutItself
+  m_Name: Coconut
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -168,20 +167,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31447354fdbb54b40b364c7c35b5e1f1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemSelector
---- !u!114 &5930577007822984849
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1365913697517688026}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 436fe4df789d4104bb4c18c96ee07ba7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FruitHeal
-  playerHealth: {fileID: 0}
-  healthRegen: 1
 --- !u!1 &9026743291368532825
 GameObject:
   m_ObjectHideFlags: 0
@@ -192,6 +177,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3770840704066929901}
   - component: {fileID: 7499761045662915863}
+  - component: {fileID: 7286827802430128224}
   m_Layer: 0
   m_Name: Coconut
   m_TagString: Untagged
@@ -230,9 +216,22 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.28016117, y: 0.28081176, z: 0.049809456}
   m_Center: {x: -0.00088810024, y: 0.1409391, z: -0.00014495777}
+--- !u!114 &7286827802430128224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9026743291368532825}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 436fe4df789d4104bb4c18c96ee07ba7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FruitHeal
+  healthRegen: 1

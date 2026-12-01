@@ -15,7 +15,7 @@ public class FruitHeal : MonoBehaviour
 
     private void OnCollisionEnter(Collision other)
     {
-        if (other.gameObject.tag == "Player")
+        if (other.gameObject.tag == "Player" && playerHealth.health < 3)
         {
             // Fruit heals player by 1 heart
             playerHealth.HealthRegen(healthRegen);

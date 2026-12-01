@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 7532323175506356895}
   - component: {fileID: 8520581089515555283}
   m_Layer: 0
-  m_Name: DaffodilItself
+  m_Name: Daffodil
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

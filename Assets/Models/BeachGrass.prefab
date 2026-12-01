@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 7124679921453046882}
   - component: {fileID: 5705423602840015156}
   m_Layer: 0
-  m_Name: GrassItself
+  m_Name: BeachGrass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -70,7 +70,7 @@ GameObject:
   - component: {fileID: 6327478068828928979}
   - component: {fileID: 7783455143147750032}
   m_Layer: 0
-  m_Name: StickItself
+  m_Name: Stick
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -234,5 +234,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 436fe4df789d4104bb4c18c96ee07ba7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FruitHeal
-  playerHealth: {fileID: 0}
   healthRegen: 1

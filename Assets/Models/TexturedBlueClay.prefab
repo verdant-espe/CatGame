@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 4397032482866987473}
   - component: {fileID: 9081359413719566900}
   m_Layer: 0
-  m_Name: Clay
+  m_Name: TexturedBlueClay
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

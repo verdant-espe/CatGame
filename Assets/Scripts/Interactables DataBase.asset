@@ -237,3 +237,7 @@ MonoBehaviour:
     <ID>k__BackingField: 54
     <Size>k__BackingField: {x: 1, y: 1}
     <Prefab>k__BackingField: {fileID: 7524151661685054720, guid: 864884d4e2a0fd8438aa61898caa5352, type: 3}
+  - <Name>k__BackingField: Snowy Grass
+    <ID>k__BackingField: 55
+    <Size>k__BackingField: {x: 1, y: 1}
+    <Prefab>k__BackingField: {fileID: 4462210922933173296, guid: 05ceb16783566314db4af5271cfa77d0, type: 3}

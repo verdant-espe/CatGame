@@ -49,7 +49,7 @@ GameObject:
   - component: {fileID: 6869427555565536644}
   - component: {fileID: 3793475235719924134}
   m_Layer: 0
-  m_Name: PotItself
+  m_Name: Pot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

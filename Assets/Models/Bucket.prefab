@@ -69,7 +69,7 @@ GameObject:
   - component: {fileID: 8305055832981934772}
   - component: {fileID: 527815564846950690}
   m_Layer: 0
-  m_Name: BucketItself
+  m_Name: Bucket
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

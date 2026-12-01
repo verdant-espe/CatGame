@@ -14,9 +14,8 @@ GameObject:
   - component: {fileID: 6630113646949330559}
   - component: {fileID: 8407398227075020479}
   - component: {fileID: 9049896105541428029}
-  - component: {fileID: 800793166746020782}
   m_Layer: 0
-  m_Name: AcornItself
+  m_Name: Acorn
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -168,20 +167,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.34131214, y: 0.34359345, z: 0.06064451}
   m_Center: {x: -0.0007553963, y: 0.002412446, z: 0.002162714}
---- !u!114 &800793166746020782
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3387088315249452524}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 436fe4df789d4104bb4c18c96ee07ba7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FruitHeal
-  playerHealth: {fileID: 0}
-  healthRegen: 1
 --- !u!1 &5924947271547272908
 GameObject:
   m_ObjectHideFlags: 0
@@ -192,6 +177,7 @@ GameObject:
   m_Component:
   - component: {fileID: 127400449785690164}
   - component: {fileID: 2753075617461219684}
+  - component: {fileID: 4835252020173056892}
   m_Layer: 0
   m_Name: Acorn
   m_TagString: Untagged
@@ -230,9 +216,22 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.33886248, y: 0.34395522, z: 0.07573334}
   m_Center: {x: 0.000018371453, y: 0.167, z: 0.00080695364}
+--- !u!114 &4835252020173056892
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5924947271547272908}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 436fe4df789d4104bb4c18c96ee07ba7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FruitHeal
+  healthRegen: 1

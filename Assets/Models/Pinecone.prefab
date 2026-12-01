@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 8935553220447004584}
   - component: {fileID: 1843155614912678807}
   m_Layer: 0
-  m_Name: PineconeItself
+  m_Name: Pinecone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

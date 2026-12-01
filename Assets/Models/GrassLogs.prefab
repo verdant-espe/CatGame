@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 5511246895591918349}
   - component: {fileID: 1894954690510971803}
   m_Layer: 0
-  m_Name: Logs
+  m_Name: GrassLogs
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

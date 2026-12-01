@@ -51,7 +51,7 @@ GameObject:
   - component: {fileID: 921199048845232462}
   - component: {fileID: 1135134857414003353}
   m_Layer: 0
-  m_Name: Wood
+  m_Name: BeachWood
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
