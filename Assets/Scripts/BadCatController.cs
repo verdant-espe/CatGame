@@ -20,11 +20,14 @@ public class BadCatController : MonoBehaviour
     // Tells whether or not player is grounded
     private bool isGrounded;
 
+    // Controls the direction the player sprite is facing
+    private int facingDirection = 1;
+
     // References Rigidbody
     Rigidbody rb;
 
-    // Controls the direction the player sprite is facing
-    private int facingDirection = 1;
+    // References camera focal point
+    private GameObject focalPoint;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -33,7 +36,10 @@ public class BadCatController : MonoBehaviour
         // Gets component for RigidBody
         rb = GetComponent<Rigidbody>();
 
-        // 
+        // Finds focal point game object
+        focalPoint = GameObject.Find("FocalPoint");
+
+        // Jump height
         jump = new Vector3(0.0f, 2.5f, 0.0f);
         
     }
@@ -54,10 +60,10 @@ public class BadCatController : MonoBehaviour
         }
 
         // Moves the player forwards and backwards
-        transform.Translate(Vector3.forward * Time.deltaTime * moveSpeed * forwardInput);
+        transform.Translate(focalPoint.transform.forward * Time.deltaTime * moveSpeed * forwardInput);
 
         // Moves the player left and right
-        transform.Translate(Vector3.right * Time.deltaTime * moveSpeed * horizontalInput );
+        transform.Translate(focalPoint.transform.right * Time.deltaTime * moveSpeed * horizontalInput );
 
         // Lets player jump
         if(Input.GetKeyDown(KeyCode.Space) && isGrounded)
@@ -68,7 +74,7 @@ public class BadCatController : MonoBehaviour
         }
     }
 
-    // Sets Flip method
+    // Flips player based on if they're facing left or right
     void Flip()
     {
         // Changes the direction player is facing

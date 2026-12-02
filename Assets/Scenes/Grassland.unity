@@ -670,7 +670,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 330585546}
+  - {fileID: 585940057}
   - {fileID: 1359793503}
   m_Father: {fileID: 196986347}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -3474,7 +3474,7 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 288292075}
   m_Enabled: 1
-  m_CellSize: {x: 0.3, y: 0.32, z: 0.3}
+  m_CellSize: {x: 0.29, y: 0.32, z: 0.3}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
@@ -3565,11 +3565,11 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.006950021, y: 0.3263936, z: -1.5430002}
+  m_LocalPosition: {x: -0.0025999546, y: 0.33200002, z: -1.5390005}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 38738655}
+  m_Father: {fileID: 585940057}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
@@ -6476,6 +6476,51 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+--- !u!1 &585940055
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 585940057}
+  - component: {fileID: 585940056}
+  m_Layer: 0
+  m_Name: FocalPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &585940056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 585940055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f75dda9c51dde2c4d8702ff48b9f1557, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraController
+--- !u!4 &585940057
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 585940055}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.009549975, y: -0.005606413, z: -0.00399971}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 330585546}
+  m_Father: {fileID: 38738655}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &586683789
 GameObject:
   m_ObjectHideFlags: 0
@@ -8841,7 +8886,7 @@ MonoBehaviour:
   database: {fileID: 11400000, guid: b8bf682b92f9e334b92d217efb36f240, type: 2}
   gridVisual: {fileID: 1309121668}
   interactablePlacer: {fileID: 1480880488}
-  placedGameObject: []
+  carryDrop: {fileID: 38738662}
 --- !u!1 &910970921
 GameObject:
   m_ObjectHideFlags: 0
@@ -17589,7 +17634,7 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1697507839}
   m_Enabled: 1
-  m_CellSize: {x: 0.3, y: 0.32, z: 0.3}
+  m_CellSize: {x: 0.29, y: 0.32, z: 0.3}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
@@ -21049,7 +21094,7 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1924089933}
   m_Enabled: 1
-  m_CellSize: {x: 0.3, y: 0.32, z: 0.3}
+  m_CellSize: {x: 0.29, y: 0.32, z: 0.3}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
@@ -23491,7 +23536,7 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2055973792}
   m_Enabled: 1
-  m_CellSize: {x: 0.3, y: 0.32, z: 0.3}
+  m_CellSize: {x: 0.29, y: 0.32, z: 0.3}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0

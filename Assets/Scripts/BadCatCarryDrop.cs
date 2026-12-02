@@ -7,9 +7,10 @@ public class BadCatCarryDrop : MonoBehaviour
     [SerializeField] private Transform badcatCharTransform;
     // Serializes a field for the layer mask
     [SerializeField] private LayerMask pickupLayerMask;
+    // Serializes a field for the grab point
     [SerializeField] private Transform interactableGrabPointTransform;
 
-    // Stores a private DetectGrabbable
+    // Stores a private DetectInteractable
     private DetectInteractable detectInteractable;
 
     private void Update()

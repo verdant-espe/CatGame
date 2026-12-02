@@ -36,13 +36,13 @@ public class PlacementSystem : MonoBehaviour
     // References InteractablePlacer
     [SerializeField] private InteractablePlacer interactablePlacer;
 
-    // Creates a list for GameObjects
-    [SerializeField]
-    private List<GameObject> placedGameObject = new();
+    // References BadCatCarryDrop
+    [SerializeField] private BadCatCarryDrop carryDrop;
 
     private void Start()
     {
         StopPlacement();
+
         // Defines groundData
         groundData = new GridData();
 
@@ -57,6 +57,9 @@ public class PlacementSystem : MonoBehaviour
     {
         // Calls StopPlacement
         StopPlacement();
+
+        // Diasables carry script
+        carryDrop.enabled = false;
 
         // Called when interactable has ID, can be placed
         gridVisual.SetActive(true);
@@ -116,7 +119,7 @@ public class PlacementSystem : MonoBehaviour
     private void PlaceStructure()
     {
         // If pointer is over UI, return
-        if(inputManager.IsPointerOverUI())
+        if (inputManager.IsPointerOverUI())
         {
             return;
         }
@@ -152,9 +155,15 @@ public class PlacementSystem : MonoBehaviour
         return selectedData.CanPlaceItemAt(gridPosition, database.interactableData[selectedInteractableIndex].Size);
     }
 
-    // Stops items from being placed in another item's place
+    // Stops player from placing down items when Esc key is pressed
     private void StopPlacement()
     {
+        // References BadCatCarryDrop script from player
+        carryDrop = GameObject.Find("BadCat").GetComponent<BadCatCarryDrop>();
+
+        // Enables carry script
+        carryDrop.enabled = true;
+
         // Resets when index equals -1
         selectedInteractableIndex = -1;
 
