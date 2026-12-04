@@ -26,6 +26,7 @@ public class BadCatController : MonoBehaviour
     // References camera focal point
     private GameObject focalPoint;
 
+    // References sprite renderer
     private SpriteRenderer spriteRenderer;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -37,6 +38,7 @@ public class BadCatController : MonoBehaviour
         // Finds focal point game object
         focalPoint = GameObject.Find("FocalPoint");
 
+        // Assigns spriteRenderer to sprite renderer component
         spriteRenderer = GetComponent<SpriteRenderer>();
 
         // Jump height
@@ -76,6 +78,7 @@ public class BadCatController : MonoBehaviour
             // Uses force to bring down player after jump
             rb.AddForce(jump * jumpForce, ForceMode.Impulse);
             isGrounded = false;
+
         }
     }
 

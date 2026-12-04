@@ -1,5 +1,6 @@
 using System.Runtime.CompilerServices;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class ChangeAnim : MonoBehaviour
 {
@@ -9,19 +10,14 @@ public class ChangeAnim : MonoBehaviour
     // References player rigidbody
     Rigidbody rb;
 
-    // References player health
-    public BadCatHealth badCatHealth;
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
     // Controls the sprite's animations
         catAnimator = GetComponent<Animator>();
+
     // Sets rigidbody for player 
         rb = GetComponent<Rigidbody>();
-
-    // Assigns badCatHealth to BadCatHealth script
-        badCatHealth = GetComponent<BadCatHealth>();
     }
 
     // Update is called once per frame
@@ -86,14 +82,5 @@ public class ChangeAnim : MonoBehaviour
     private void FixedUpdate()
     {
         catAnimator.SetFloat("DoFall", rb.linearVelocity.y);
-    }
-
-    // Changes to hurt sprite when player touches harmful item
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.gameObject.CompareTag("Harm"))
-        {
-            catAnimator.SetTrigger("DoHurt");
-        }
     }
 }

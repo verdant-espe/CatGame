@@ -1,5 +1,7 @@
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class BadCatHealth : MonoBehaviour
@@ -13,12 +15,30 @@ public class BadCatHealth : MonoBehaviour
     // Accesses heart sprites on UI
     public Image[] hearts;
 
+    // Tells if the player has died
+    public bool isPlayerDead;
 
     // Creates a public int for the full heart sprite
     public Sprite fullHeart;
 
     // Creates a public int for the empty heart sprite
     public Sprite emptyHeart;
+
+    // References animator
+    [SerializeField] private Animator animator;
+
+    // References animator
+    [SerializeField] private BadCatController controller;
+
+    private void Start()
+    {
+        // Assigns animator to Animator component
+       animator = GetComponent<Animator>();
+        // assigns controller to BadCatController
+        controller = GameObject.Find("BadCat").GetComponent<BadCatController>();
+        // Player is alive on start
+       isPlayerDead = false;
+    }
 
     //Makes sure player does not have more health than number of hearts
     private void FixedUpdate()
@@ -65,10 +85,15 @@ public class BadCatHealth : MonoBehaviour
         // Item deals player 1 damage
         health -=damgAmount;
 
+        animator.SetTrigger("DoHurt");
+
         // If health is less than 0, player dies
         if (health <= 0)
         {
-            Destroy(gameObject);
+            isPlayerDead = true;
+            controller.enabled = false;
+            animator.SetTrigger("DoDeath");
+            StartCoroutine(PlayDeathAnim());
         }
     }
 
@@ -76,5 +101,21 @@ public class BadCatHealth : MonoBehaviour
     public void HealthRegen(int healthRegenAmount)
     {
         health += healthRegenAmount;
+    }
+
+    public void Respawn()
+    {
+        // Reloads the scene
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    IEnumerator PlayDeathAnim()
+    {
+        // If player dies, play death animation for five seconds before destroying
+        while (isPlayerDead == true)
+        {
+            yield return new WaitForSeconds(2.0f);
+            Respawn();
+        }
     }
 }

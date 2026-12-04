@@ -3628,13 +3628,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc6fd00603f7ece4c96c71b349eb2d67, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraScroller
-  mCamera: {fileID: 0}
-  zoomTarget: 0
-  multiplier: 2
-  minZoom: 1
-  maxZoom: 10
-  smoothTime: 0.1
-  velocity: 0
 --- !u!224 &344101204 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4971262673695263509, guid: add094db031e1ed41b4f49fcdbdafe5c, type: 3}
