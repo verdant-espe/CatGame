@@ -18155,7 +18155,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 930ac80204b35f848b1d1870f29fdc4f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChangeAnim
-  badCatHealth: {fileID: 0}
 --- !u!95 &1511230770
 Animator:
   serializedVersion: 7
@@ -18315,8 +18314,11 @@ MonoBehaviour:
   - {fileID: 2026132023}
   - {fileID: 1005146384}
   - {fileID: 935235473}
+  isPlayerDead: 0
   fullHeart: {fileID: 236714905, guid: 0af2a165e4f170c48aeeca64916e6964, type: 3}
   emptyHeart: {fileID: -887477096, guid: 0af2a165e4f170c48aeeca64916e6964, type: 3}
+  animator: {fileID: 0}
+  controller: {fileID: 0}
 --- !u!1 &1541184934
 GameObject:
   m_ObjectHideFlags: 0
