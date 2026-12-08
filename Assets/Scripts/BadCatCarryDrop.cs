@@ -13,13 +13,6 @@ public class BadCatCarryDrop : MonoBehaviour
     // Stores a private DetectInteractable
     private DetectInteractable detectInteractable;
 
-    private GameObject item;
-
-    private void Start()
-    {
-        item = GameObject.FindGameObjectWithTag("Interactable");
-    }
-
     private void Update()
     {
         // If left mouse button clicked, player picks up an object
@@ -51,13 +44,8 @@ public class BadCatCarryDrop : MonoBehaviour
                 // Clears the field
                 detectInteractable = null;
             }
+
+
         }
-
-    }
-
-    public void OnDrawGizmos()
-    {
-        Gizmos.color = Color.red;
-        Gizmos.DrawLine(transform.position, transform.right * 500f);
     }
 }

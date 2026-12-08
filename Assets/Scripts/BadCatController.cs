@@ -49,9 +49,9 @@ public class BadCatController : MonoBehaviour
     /// Creates a red line from the player's position that faces right
     public void OnDrawGizmos()
     {
-        // Sets Gizmo color to red
+        //// Sets Gizmo color to red
         Gizmos.color = Color.red;
-        // Draws a line to the right
+        //// Draws a line to the right
         Gizmos.DrawLine(transform.position, transform.right * 500f);
     }
 
