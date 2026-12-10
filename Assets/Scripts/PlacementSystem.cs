@@ -74,8 +74,6 @@ public class PlacementSystem : MonoBehaviour
             return;
         }
 
-        
-
         // Shows where interactable will be placed
         cellIndicator.SetActive(true);
 

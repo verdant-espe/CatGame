@@ -21,7 +21,7 @@ public class BadCatController : MonoBehaviour
     private bool isGrounded;
 
     // References Rigidbody
-    Rigidbody rb;
+    private Rigidbody rb;
 
     // References camera focal point
     private GameObject focalPoint;
@@ -87,7 +87,6 @@ public class BadCatController : MonoBehaviour
             // Uses force to bring down player after jump
             rb.AddForce(jump * jumpForce, ForceMode.Impulse);
             isGrounded = false;
-
         }
     }
 
