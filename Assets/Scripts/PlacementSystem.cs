@@ -202,7 +202,7 @@ public class PlacementSystem : MonoBehaviour
             cellIndicator.transform.position = grid.CellToWorld(gridPosition);
         }
 
-        // If lastDetectedPosition is not equal to gridPosition and ItemSelector is active, change cell indicator color
+        // If lastDetectedPosition is not equal to gridPosition and item is active in hierarchy, change cell indicator colors
         if (lastDetectedPosition != gridPosition && ItemSelector.lastSelectedItem.gameObject.activeInHierarchy)
         {
             // Checks validity of placement
