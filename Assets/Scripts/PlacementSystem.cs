@@ -190,6 +190,7 @@ public class PlacementSystem : MonoBehaviour
         // Converts mouse position to the grid
         Vector3Int gridPosition = grid.WorldToCell(mousePosition);
 
+        // If lastDetectedPosition is not equal to gridPosition, change cell indicator colors (Placing an item)
         if (lastDetectedPosition != gridPosition)
         {
             // Checks validity of placement
@@ -202,7 +203,7 @@ public class PlacementSystem : MonoBehaviour
             cellIndicator.transform.position = grid.CellToWorld(gridPosition);
         }
 
-        // If lastDetectedPosition is not equal to gridPosition and item is active in hierarchy, change cell indicator colors
+        // If lastDetectedPosition is not equal to gridPosition and item is active in hierarchy, change cell indicator colors (Removing an item)
         if (lastDetectedPosition != gridPosition && ItemSelector.lastSelectedItem.gameObject.activeInHierarchy)
         {
             // Checks validity of placement

@@ -241,3 +241,11 @@ MonoBehaviour:
     <ID>k__BackingField: 55
     <Size>k__BackingField: {x: 1, y: 1}
     <Prefab>k__BackingField: {fileID: 4462210922933173296, guid: 05ceb16783566314db4af5271cfa77d0, type: 3}
+  - <Name>k__BackingField: Dirt
+    <ID>k__BackingField: 56
+    <Size>k__BackingField: {x: 1, y: 1}
+    <Prefab>k__BackingField: {fileID: 215429776438597919, guid: 88ebe603a3d1a344694fa8e68cdff7c5, type: 3}
+  - <Name>k__BackingField: Cake
+    <ID>k__BackingField: 57
+    <Size>k__BackingField: {x: 1, y: 1}
+    <Prefab>k__BackingField: {fileID: 7621340614094307400, guid: 9d6c0d0a3a597fa48a42238fbd007a0b, type: 3}

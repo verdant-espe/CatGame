@@ -36,8 +36,9 @@ public class BadCatHealth : MonoBehaviour
        animator = GetComponent<Animator>();
         // assigns controller to BadCatController
         controller = GameObject.Find("BadCat").GetComponent<BadCatController>();
+
         // Player is alive on start
-       isPlayerDead = false;
+        isPlayerDead = false;
     }
 
     //Makes sure player does not have more health than number of hearts
