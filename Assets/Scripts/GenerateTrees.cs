@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.VFX;
 
 public class GenerateTrees : MonoBehaviour
 {
@@ -37,7 +36,10 @@ public class GenerateTrees : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // Sets a time at start
         SetRandomTime();
+
+        // Time is equal to minTime
         time = minTime;
     }
 
@@ -56,14 +58,14 @@ public class GenerateTrees : MonoBehaviour
     }
     void SpawnTree()
     {
-        // Spawns tree at random position
-        Vector3 spawnPos = new Vector3(Random.Range(spawnLimitXLeft, spawnLimitXRight), spawnLimitY, Random.Range(spawnLimitZBack, spawnLimitZFront));
+            // Spawns tree at random position
+            Vector3 spawnPos = new Vector3(Random.Range(spawnLimitXLeft, spawnLimitXRight), spawnLimitY, Random.Range(spawnLimitZBack, spawnLimitZFront));
 
-        // Resets time
-        time = 0;
+            // Spawns in a tree
+            Instantiate(tree, spawnPos, tree.transform.rotation);
 
-        // Spawns in a tree
-        Instantiate(tree, spawnPos, tree.transform.rotation);
+            // Resets time
+            time = 0;
     }
 
     void SetRandomTime()

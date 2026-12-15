@@ -142,7 +142,6 @@ public class PlacementSystem : MonoBehaviour
 
         // Accesses item from list
         selectedData.AddItemAt(gridPosition, database.interactableData[selectedInteractableIndex].Size, database.interactableData[selectedInteractableIndex].ID, index);
-
     }
 
     private bool CheckPlacementValidity(Vector3Int gridPosition, int selectedInteractableIndex)
