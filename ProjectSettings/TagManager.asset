@@ -9,6 +9,7 @@ TagManager:
   - Water
   - Tree
   - Flower
+  - Ground
   layers:
   - Default
   - TransparentFX

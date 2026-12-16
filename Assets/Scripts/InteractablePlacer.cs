@@ -5,8 +5,7 @@ using UnityEngine;
 public class InteractablePlacer : MonoBehaviour
 {
     // Creates a list for GameObjects
-    [SerializeField]
-    private List<GameObject> placedGameObject = new();
+    [SerializeField] private List<GameObject> placedGameObject = new();
 
     public int PlaceItem(GameObject prefab, Vector3 position)
     {

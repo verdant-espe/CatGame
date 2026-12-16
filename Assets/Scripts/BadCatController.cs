@@ -42,16 +42,15 @@ public class BadCatController : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
 
         // Jump height
-        jump = new Vector3(0.0f, 2.5f, 0.0f);
-        
+        jump = new Vector3(0.0f, 2.5f, 0.0f);       
     }
 
     /// Creates a red line from the player's position that faces right
     public void OnDrawGizmos()
     {
-        //// Sets Gizmo color to red
+        // Sets Gizmo color to red
         Gizmos.color = Color.red;
-        //// Draws a line to the right
+        // Draws a line to the right
         Gizmos.DrawLine(transform.position, transform.right * 500f);
     }
 
@@ -75,8 +74,8 @@ public class BadCatController : MonoBehaviour
             spriteRenderer.flipX = false;
         }
 
-            // Moves the player forwards and backwards
-            transform.Translate(focalPoint.transform.forward * Time.deltaTime * moveSpeed * forwardInput);
+        // Moves the player forwards and backwards
+        transform.Translate(focalPoint.transform.forward * Time.deltaTime * moveSpeed * forwardInput);
 
         // Moves the player left and right
         transform.Translate(focalPoint.transform.right * Time.deltaTime * moveSpeed * horizontalInput );

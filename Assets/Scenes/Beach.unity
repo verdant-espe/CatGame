@@ -19163,7 +19163,7 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
+  near clip plane: 0.01
   far clip plane: 1000
   field of view: 60
   orthographic: 0
@@ -24857,6 +24857,10 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 455024468}
+    - target: {fileID: 4039570645654351167, guid: 18dd1ec71d4422a4fb4980fcc98a7ad9, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     - target: {fileID: 4267597109946582242, guid: 18dd1ec71d4422a4fb4980fcc98a7ad9, type: 3}
       propertyPath: m_Mesh
       value: 
